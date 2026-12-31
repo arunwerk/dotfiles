@@ -3,8 +3,8 @@
 # Makes sure to not continue the script when a command fails or any typos present.
 set -euo pipefail
 
-core_pkgs=(hyprland ghostty waybar mako wofi thunar firefox neovim tree-sitter-cli hyprpaper nvidia-open tmux otf-font-awesome ttf-jetbrains-mono-nerd stow starship ly bluez bluez-utils openssh)
-audio_pkgs=(pipewire pipewire-jack wireplumber)
+core_pkgs=(hyprland ghostty waybar mako wofi thunar firefox neovim tree-sitter-cli hyprpaper nvidia-open tmux otf-font-awesome ttf-jetbrains-mono-nerd stow starship ly bluez bluez-utils openssh brightnessctl nodejs npm)
+audio_pkgs=(pipewire pipewire-jack pipewire-pulse wireplumber pavucontrol)
 sys_pkgs=(hyprpolkitagent xdg-desktop-portal-hyprland xdg-desktop-portal-gtk wl-clipboard)
 tkits_pkgs=(qt5-wayland qt6-wayland noto-fonts)
 base_pkgs=(base base-devel linux linux-firmware vim git networkmanager man-db grub efibootmgr)
